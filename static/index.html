@@ -1,77 +1,61 @@
 
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI Betting Robot V1</title>
-  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>AI Betting Robot</h1>
-    <p>Sports Intelligence Dashboard V1</p>
-    <span id="mode">REAL READY</span>
-  </header>
 
-  <main>
-    <section class="stats">
-      <article>
-        <h3>Bankroll</h3>
-        <strong id="bankroll">$50.00</strong>
-      </article>
-      <article>
-        <h3>Risk per bet</h3>
-        <strong id="risk">$0.50</strong>
-      </article>
-      <article>
-        <h3>Daily loss limit</h3>
-        <strong id="daily">$1.50</strong>
-      </article>
-    </section>
+<header>
+  <h1>AI Betting Robot V1</h1>
+  <p>Sports Intelligence Dashboard</p>
+  <span class="badge">DEMO MODE</span>
+</header>
 
-    <section class="panel">
-      <h2>Sports Scanner</h2>
-      <button id="scanBtn">Refresh Scanner</button>
-      <div id="scanner">Connecting...</div>
-      <ul>
-        <li>Football</li>
-        <li>Basketball</li>
-        <li>Soccer</li>
-        <li>Tennis</li>
-        <li>MMA / UFC</li>
-        <li>Hockey</li>
-        <li>Baseball</li>
-      </ul>
-    </section>
+<main id="app">
 
-    <section class="panel">
-      <h2>Bet Tracker</h2>
-      <form id="betForm">
-        <input name="sport" placeholder="Sport" required>
-        <input name="event" placeholder="Game / Event" required>
-        <input name="selection" placeholder="Selection" required>
-        <input name="odds_decimal" type="number"
-          step="0.01" min="1.01" placeholder="Decimal odds" required>
-        <input name="stake" type="number"
-          step="0.01" min="0.01" placeholder="Stake ($)" required>
-        <button type="submit">Save Bet Record</button>
-      </form>
-      <p id="formMsg"></p>
-    </section>
+  <section class="card">
+    <h2>Virtual Balance</h2>
+    <div class="balance" id="balance">$50.00</div>
+    <p>Simulation account</p>
+  </section>
 
-    <section class="panel">
-      <h2>Bet History</h2>
-      <div id="history">No records yet.</div>
-    </section>
+  <section class="grid">
+    <div class="stat">
+      Open Bets
+      <strong id="open-bets">0</strong>
+    </div>
 
-    <footer>
-      Betting automation disabled.
-      No bets are sent to BetMGM.
-    </footer>
-  </main>
+    <div class="stat">
+      Daily Bets
+      <strong id="daily-bets">0</strong>
+    </div>
+  </section>
 
-  <script src="/static/app.js"></script>
+  <section class="card">
+    <h2>Betting Signals</h2>
+    <div id="signals">
+      No signals available.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Bet History</h2>
+    <div id="history">
+      No bets recorded.
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  AI Betting Robot V1 | DEMO ONLY
+</footer>
+
+<script src="app.js"></script>
+
 </body>
 </html>
